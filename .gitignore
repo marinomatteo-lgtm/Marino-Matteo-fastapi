@@ -218,6 +218,7 @@ tempCodeRunnerFile.py
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+dati_appartamenti.csv
 
 # Streamlit
 .streamlit/secrets.toml
