@@ -1,5 +1,29 @@
-<h2>Dati e modello</h2>
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Admin - limiti del canone</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h1>Limiti del canone</h1>
+<p>Scegli i valori minimo e massimo accettati dalla pagina del canone.</p>
 
+<form id="modulo">
+<label>Superficie (m²): minimo e massimo</label>
+<input type="number" id="superficie_mq_min" step="any" required>
+<input type="number" id="superficie_mq_max" step="any" required>
+<label>Distanza dal centro (km): minimo e massimo</label>
+<input type="number" id="distanza_centro_km_min" step="any" required>
+<input type="number" id="distanza_centro_km_max" step="any" required>
+<label>Piano: minimo e massimo</label>
+<input type="number" id="piano_min" required>
+<input type="number" id="piano_max" required>
+<button type="submit">Salva i limiti</button>
+</form>
+<p id="risultato"></p>
+
+<h2>Dati e modello</h2>
 <label for="file_csv">1. File CSV dei dati</label>
 <input type="file" id="file_csv" accept=".csv">
 <button type="button" id="btn_csv">Carica il CSV</button>
@@ -10,5 +34,9 @@
 
 <label>3. Limiti dai dati</label>
 <button type="button" id="btn_calcola">Calcola minimo e massimo dal CSV</button>
-
 <p id="stato"></p>
+
+<p><a href="/canone">← Torna al canone</a></p>
+<script src="/static/admin.js"></script>
+</body>
+</html>
