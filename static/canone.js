@@ -1,3 +1,14 @@
+async function caricaLimiti() {
+  const risposta = await fetch("/limiti");
+  const limiti = await risposta.json();
+  for (const campo in limiti) {
+    const casella = document.getElementById(campo);
+    casella.min = limiti[campo].minimo;
+    casella.max = limiti[campo].massimo;
+  }
+}
+caricaLimiti();
+
 const modulo = document.getElementById("modulo");
 const risultato = document.getElementById("risultato");
 
